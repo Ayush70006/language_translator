@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neural Translate - AI Language Translator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div id="app">
+    <div class="app-wrapper">
+      <!-- Abstract Art Background -->
+      <div class="dynamic-background">
+        <!-- Fluid Abstract Shapes -->
+        <div class="abstract-shapes">
+          <div class="fluid-shape fluid-shape-1"></div>
+          <div class="fluid-shape fluid-shape-2"></div>
+          <div class="fluid-shape fluid-shape-3"></div>
+          <div class="fluid-shape fluid-shape-4"></div>
+          <div class="fluid-shape fluid-shape-5"></div>
+        </div>
+
+        <!-- Abstract Paint Strokes -->
+        <div class="paint-strokes">
+          <div class="paint-stroke stroke-1"></div>
+          <div class="paint-stroke stroke-2"></div>
+          <div class="paint-stroke stroke-3"></div>
+        </div>
+
+        <!-- Abstract Color Splashes -->
+        <div class="color-splashes">
+          <div class="color-splash splash-1"></div>
+          <div class="color-splash splash-2"></div>
+          <div class="color-splash splash-3"></div>
+          <div class="color-splash splash-4"></div>
+        </div>
+
+        <!-- Abstract Flowing Lines -->
+        <div class="flowing-lines">
+          <div class="flow-line flow-line-1"></div>
+          <div class="flow-line flow-line-2"></div>
+          <div class="flow-line flow-line-3"></div>
+          <div class="flow-line flow-line-4"></div>
+        </div>
+
+        <!-- Abstract Texture Overlay -->
+        <div class="texture-overlay"></div>
+      </div>
+
+      <!-- Theme Toggle -->
+      <button id="theme-toggle" class="theme-toggle">
+        <span class="sun-icon">☀️</span>
+        <span class="moon-icon">🌙</span>
+      </button>
+
+      <!-- Main Interface -->
+      <div class="interface-container">
+        <!-- Description Section -->
+        <div class="description-section">
+          <div class="description-title">
+            <span>🌊</span>
+            Neural Language Translator
+          </div>
+          <div class="description-content">
+            Experience the future of communication with our advanced AI-powered translation platform. Seamlessly bridge
+            language gaps with cutting-edge technology that delivers accurate, contextual translations in real-time.
+          </div>
+
+          <div class="feature-category">
+            <h4 class="category-title">🚀 Core Features</h4>
+            <ul class="feature-list">
+              <li class="feature-item">
+                <span class="feature-icon">🌍</span>
+                <span>15+ Global Languages</span>
+              </li>
+              <li class="feature-item">
+                <span class="feature-icon">⚡</span>
+                <span>Lightning-Fast Translation</span>
+              </li>
+              <li class="feature-item">
+                <span class="feature-icon">🎯</span>
+                <span>Smart Auto-Detection</span>
+              </li>
+              <li class="feature-item">
+                <span class="feature-icon">🔄</span>
+                <span>Instant Language Swap</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="feature-category">
+            <h4 class="category-title">🎤 Voice Technology</h4>
+            <ul class="feature-list">
+              <li class="feature-item">
+                <span class="feature-icon">🗣️</span>
+                <span>Speech-to-Text Input</span>
+              </li>
+              <li class="feature-item">
+                <span class="feature-icon">🔊</span>
+                <span>Natural Voice Output</span>
+              </li>
+              <li class="feature-item">
+                <span class="feature-icon">🎵</span>
+                <span>Native Pronunciation</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="feature-category">
+            <h4 class="category-title">✨ User Experience</h4>
+            <ul class="feature-list">
+              <li class="feature-item">
+                <span class="feature-icon">📱</span>
+                <span>Responsive Design</span>
+              </li>
+              <li class="feature-item">
+                <span class="feature-icon">🌙</span>
+                <span>Ocean Blue Themes</span>
+              </li>
+              <li class="feature-item">
+                <span class="feature-icon">📋</span>
+                <span>Smart Copy Function</span>
+              </li>
+              <li class="feature-item">
+                <span class="feature-icon">💎</span>
+                <span>Premium Quality, Free</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="description-footer">
+            <p class="footer-text">
+              <strong>Trusted by thousands</strong> of users worldwide for personal, business, and educational
+              communication needs.
+            </p>
+          </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+          <!-- Header -->
+          <div class="header">
+            <h1 class="main-title">Language Translator</h1>
+            <p class="main-subtitle">Translate text between languages instantly</p>
+          </div>
+
+          <!-- Translation Card -->
+          <div class="translation-card">
+            <!-- Language Selection -->
+            <div class="language-selection">
+              <div class="language-group">
+                <label class="language-label">From</label>
+                <select id="source-lang" class="lang-select">
+                  <!-- Options populated by script.js -->
+                </select>
+              </div>
+
+              <button id="swap-languages" class="swap-btn">⇄</button>
+
+              <div class="language-group">
+                <label class="language-label">To</label>
+                <select id="target-lang" class="lang-select">
+                  <!-- Options populated by script.js -->
+                </select>
+              </div>
+            </div>
+
+            <!-- Text Areas -->
+            <div class="text-areas">
+              <div class="text-group">
+                <div class="text-header">
+                  <label class="text-label">Enter text to translate</label>
+                  <button id="voice-input-btn" class="voice-btn" title="Voice input">
+                    <span class="voice-icon">🎤</span>
+                  </button>
+                </div>
+                <textarea id="source-text" class="text-area"
+                  placeholder="Type your text here or click the microphone to speak..."></textarea>
+              </div>
+
+              <div class="text-group">
+                <div class="text-header">
+                  <label class="text-label">Translation</label>
+                  <button id="voice-output-btn" class="voice-btn" title="Listen to translation" disabled>
+                    <span class="voice-icon">🔊</span>
+                  </button>
+                </div>
+                <textarea id="target-text" class="text-area output" placeholder="Translation will appear here..."
+                  readonly></textarea>
+              </div>
+            </div>
+
+            <!-- Controls -->
+            <div class="controls">
+              <button id="clear-input" class="action-btn">Clear</button>
+              <button id="translate-btn" class="translate-btn">
+                <span class="btn-text">Translate</span>
+                <div class="loading-spinner">🔄</div>
+              </button>
+              <button id="copy-output" class="action-btn" disabled>Copy</button>
+            </div>
+
+            <!-- Footer Info -->
+            <div class="footer-info">
+              <div class="char-counter">
+                <span id="char-count">0</span> / 5000 characters
+              </div>
+              <div class="detection-status">
+                <span id="detected-language"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
